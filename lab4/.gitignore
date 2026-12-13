@@ -1,0 +1,42 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Scrapy cache
+.scrapy/
+httpcache/
+
+# Browser binaries
+ms-playwright/
+
+# Temporary files
+*.tmp
+*.part
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+# Intermediate smoke test exports
+results/*_smoke.json
+results/*_smoke.csv
+
+# Temporary logs
+results/logs/*.log
