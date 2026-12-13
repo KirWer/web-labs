@@ -1,0 +1,262 @@
+{
+  "news": {
+    "records": 120,
+    "unique_urls": 120,
+    "duplicate_urls": 0,
+    "earliest_date": "2026-12-12",
+    "latest_date": "2026-12-13",
+    "sources": {
+      "habr": 120
+    },
+    "missing_summaries": 0,
+    "title_length": {
+      "count": 120,
+      "min": 13.0,
+      "max": 112.0,
+      "mean": 68.7,
+      "median": 70.5,
+      "std": 24.64,
+      "q1": 47.75,
+      "q3": 88.25
+    },
+    "summary_length": {
+      "count": 120,
+      "min": 100.0,
+      "max": 2958.0,
+      "mean": 686.18,
+      "median": 566.5,
+      "std": 498.97,
+      "q1": 337.0,
+      "q3": 896.25
+    },
+    "summary_words": {
+      "count": 120,
+      "min": 14.0,
+      "max": 462.0,
+      "mean": 101.43,
+      "median": 83.0,
+      "std": 77.61,
+      "q1": 49.0,
+      "q3": 131.5
+    },
+    "by_date": {
+      "2026-12-12": 38,
+      "2026-12-13": 82
+    }
+  },
+  "products": {
+    "records": 162,
+    "unique_urls": 162,
+    "duplicate_urls": 0,
+    "currency": "USD",
+    "ratings_present": 0,
+    "ratings_missing": 162,
+    "price": {
+      "count": 162,
+      "min": 24.99,
+      "max": 1799.0,
+      "mean": 769.92,
+      "median": 714.5,
+      "std": 438.44,
+      "q1": 405.42,
+      "q3": 1166.09
+    },
+    "by_store": {
+      "webscraper": 147,
+      "demoblaze": 15
+    },
+    "by_category": {
+      "laptops": 123,
+      "tablets": 21,
+      "phones": 16,
+      "monitors": 2
+    },
+    "by_store_category": [
+      {
+        "store": "demoblaze",
+        "category": "laptops",
+        "count": 6
+      },
+      {
+        "store": "demoblaze",
+        "category": "monitors",
+        "count": 2
+      },
+      {
+        "store": "demoblaze",
+        "category": "phones",
+        "count": 7
+      },
+      {
+        "store": "webscraper",
+        "category": "laptops",
+        "count": 117
+      },
+      {
+        "store": "webscraper",
+        "category": "phones",
+        "count": 9
+      },
+      {
+        "store": "webscraper",
+        "category": "tablets",
+        "count": 21
+      }
+    ],
+    "price_by_category": [
+      {
+        "category": "laptops",
+        "count": 123,
+        "min": 295.99,
+        "max": 1799.0,
+        "mean": 903.89,
+        "median": 1099.0,
+        "std": 391.73,
+        "q1": 485.06,
+        "q3": 1207.79
+      },
+      {
+        "category": "monitors",
+        "count": 2,
+        "min": 230.0,
+        "max": 400.0,
+        "mean": 315.0,
+        "median": 315.0,
+        "std": 85.0,
+        "q1": 272.5,
+        "q3": 357.5
+      },
+      {
+        "category": "phones",
+        "count": 16,
+        "min": 24.99,
+        "max": 899.99,
+        "mean": 502.87,
+        "median": 575.0,
+        "std": 331.09,
+        "q1": 116.74,
+        "q3": 805.0
+      },
+      {
+        "category": "tablets",
+        "count": 21,
+        "min": 69.99,
+        "max": 603.99,
+        "mean": 232.04,
+        "median": 130.99,
+        "std": 177.3,
+        "q1": 101.99,
+        "q3": 320.99
+      }
+    ]
+  },
+  "performance": {
+    "spiders": [
+      {
+        "spider": "news",
+        "records": 120,
+        "pages": 6,
+        "elapsed_seconds": 20.200207,
+        "records_per_second": 5.9405,
+        "records_per_minute": 356.43,
+        "scrapy_requests": 7,
+        "http_200": 7,
+        "http_404": 0,
+        "retries": 0,
+        "errors": 0,
+        "warnings": 0,
+        "cleaned": 120,
+        "validated": 120,
+        "unique": 120,
+        "dropped": 0,
+        "playwright_requests": 0,
+        "browser_count": 0,
+        "browser_pages": 0,
+        "finish_reason": "closespider_itemcount"
+      },
+      {
+        "spider": "ecommerce",
+        "records": 162,
+        "pages": 29,
+        "elapsed_seconds": 419.992008,
+        "records_per_second": 0.3857,
+        "records_per_minute": 23.14,
+        "scrapy_requests": 8,
+        "http_200": 7,
+        "http_404": 1,
+        "retries": 0,
+        "errors": 0,
+        "warnings": 0,
+        "cleaned": 162,
+        "validated": 162,
+        "unique": 162,
+        "dropped": 0,
+        "playwright_requests": 172,
+        "browser_count": 1,
+        "browser_pages": 6,
+        "finish_reason": "finished"
+      }
+    ],
+    "playwright": {
+      "total_requests": 172,
+      "get_requests": 154,
+      "post_requests": 18,
+      "resources": [
+        {
+          "resource_type": "image",
+          "count": 76,
+          "percentage": 44.19
+        },
+        {
+          "resource_type": "script",
+          "count": 33,
+          "percentage": 19.19
+        },
+        {
+          "resource_type": "stylesheet",
+          "count": 18,
+          "percentage": 10.47
+        },
+        {
+          "resource_type": "xhr",
+          "count": 18,
+          "percentage": 10.47
+        },
+        {
+          "resource_type": "fetch",
+          "count": 12,
+          "percentage": 6.98
+        },
+        {
+          "resource_type": "font",
+          "count": 9,
+          "percentage": 5.23
+        },
+        {
+          "resource_type": "document",
+          "count": 6,
+          "percentage": 3.49
+        }
+      ]
+    }
+  },
+  "files": {
+    "news.json": {
+      "size_bytes": 182890,
+      "sha256": "5f3e0089a961a219bd2240bcf28dd96acc558ddcfdab508dd1a0f26aba3a944f"
+    },
+    "news.csv": {
+      "size_bytes": 171962,
+      "sha256": "cf6f512df3934d4eaeed71e037df452d9c60961de25c85c22c1b3a1a2e17cd80"
+    },
+    "products.json": {
+      "size_bytes": 62152,
+      "sha256": "fe0a6a03c22caa528e075b3a10b14fddd7132ff1ed6a97132a708e7c97cbb5e5"
+    },
+    "products.csv": {
+      "size_bytes": 38711,
+      "sha256": "4c7226a8c315420303d2a022493941eabe47b43c72175bbb03d59a920252da88"
+    }
+  },
+  "total_records": 282
+}

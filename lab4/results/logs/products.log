@@ -1,0 +1,151 @@
+2026-12-14 00:44:37 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-12-14 00:44:37 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-14 00:44:37 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-12-14 00:44:37 [scrapy.middleware] INFO: Enabled item pipelines:
+['webscraper.pipelines.CleaningPipeline',
+ 'webscraper.pipelines.ValidationPipeline',
+ 'webscraper.pipelines.DuplicationPipeline']
+2026-12-14 00:44:37 [scrapy.core.engine] INFO: Spider opened
+2026-12-14 00:44:37 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-14 00:44:37 [scrapy-playwright] INFO: Starting download handler
+2026-12-14 00:44:37 [scrapy-playwright] INFO: Starting download handler
+2026-12-14 00:44:42 [ecommerce] INFO: Selected category: all
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalogs: 6
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: webscraper / laptops
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: webscraper / phones
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: webscraper / tablets
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: demoblaze / phones
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: demoblaze / laptops
+2026-12-14 00:44:42 [ecommerce] INFO: Selected catalog: demoblaze / monitors
+2026-12-14 00:44:44 [scrapy-playwright] INFO: Launching browser chromium
+2026-12-14 00:44:44 [scrapy-playwright] INFO: Browser chromium launched
+2026-12-14 00:44:54 [ecommerce] INFO: webscraper / laptops: page 1, products 6
+2026-12-14 00:44:57 [ecommerce] INFO: webscraper / phones: page 1, products 6
+2026-12-14 00:45:04 [ecommerce] INFO: webscraper / laptops: page 2, products 6
+2026-12-14 00:45:14 [ecommerce] INFO: webscraper / phones: page 2, products 3
+2026-12-14 00:45:27 [ecommerce] INFO: webscraper / laptops: page 3, products 6
+2026-12-14 00:45:37 [scrapy.extensions.logstats] INFO: Crawled 4 pages (at 4 pages/min), scraped 27 items (at 27 items/min)
+2026-12-14 00:45:42 [ecommerce] INFO: webscraper / laptops: page 4, products 6
+2026-12-14 00:45:52 [ecommerce] INFO: Demoblaze category phones: 7 products confirmed
+2026-12-14 00:45:52 [ecommerce] INFO: demoblaze / phones: page 1, products 7
+2026-12-14 00:45:52 [ecommerce] INFO: webscraper / laptops: page 5, products 6
+2026-12-14 00:46:02 [ecommerce] INFO: Demoblaze category laptops: 6 products confirmed
+2026-12-14 00:46:02 [ecommerce] INFO: demoblaze / laptops: page 1, products 6
+2026-12-14 00:46:02 [ecommerce] INFO: webscraper / laptops: page 6, products 6
+2026-12-14 00:46:09 [ecommerce] INFO: webscraper / tablets: page 1, products 6
+2026-12-14 00:46:14 [ecommerce] INFO: webscraper / laptops: page 7, products 6
+2026-12-14 00:46:24 [ecommerce] INFO: webscraper / tablets: page 2, products 6
+2026-12-14 00:46:34 [ecommerce] INFO: webscraper / laptops: page 8, products 6
+2026-12-14 00:46:37 [scrapy.extensions.logstats] INFO: Crawled 7 pages (at 3 pages/min), scraped 82 items (at 55 items/min)
+2026-12-14 00:46:39 [ecommerce] INFO: webscraper / tablets: page 3, products 6
+2026-12-14 00:46:49 [ecommerce] INFO: webscraper / laptops: page 9, products 6
+2026-12-14 00:46:59 [ecommerce] INFO: webscraper / tablets: page 4, products 3
+2026-12-14 00:47:07 [ecommerce] INFO: webscraper / laptops: page 10, products 6
+2026-12-14 00:47:14 [ecommerce] INFO: Demoblaze category monitors: 2 products confirmed
+2026-12-14 00:47:17 [ecommerce] INFO: demoblaze / monitors: page 1, products 2
+2026-12-14 00:47:22 [ecommerce] INFO: webscraper / laptops: page 11, products 6
+2026-12-14 00:47:37 [scrapy.extensions.logstats] INFO: Crawled 8 pages (at 1 pages/min), scraped 111 items (at 29 items/min)
+2026-12-14 00:47:52 [ecommerce] INFO: webscraper / laptops: page 12, products 6
+2026-12-14 00:48:22 [ecommerce] INFO: webscraper / laptops: page 13, products 6
+2026-12-14 00:48:37 [scrapy.extensions.logstats] INFO: Crawled 8 pages (at 0 pages/min), scraped 123 items (at 12 items/min)
+2026-12-14 00:48:45 [ecommerce] INFO: webscraper / laptops: page 14, products 6
+2026-12-14 00:49:07 [ecommerce] INFO: webscraper / laptops: page 15, products 6
+2026-12-14 00:49:37 [ecommerce] INFO: webscraper / laptops: page 16, products 6
+2026-12-14 00:49:37 [scrapy.extensions.logstats] INFO: Crawled 8 pages (at 0 pages/min), scraped 139 items (at 16 items/min)
+2026-12-14 00:50:07 [ecommerce] INFO: webscraper / laptops: page 17, products 6
+2026-12-14 00:50:37 [ecommerce] INFO: webscraper / laptops: page 18, products 6
+2026-12-14 00:50:37 [scrapy.extensions.logstats] INFO: Crawled 8 pages (at 0 pages/min), scraped 151 items (at 12 items/min)
+2026-12-14 00:51:07 [ecommerce] INFO: webscraper / laptops: page 19, products 6
+2026-12-14 00:51:32 [ecommerce] INFO: webscraper / laptops: page 20, products 3
+2026-12-14 00:51:37 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-14 00:51:37 [scrapy.extensions.feedexport] INFO: Stored json feed (162 items) in: lab4/results/products.json
+2026-12-14 00:51:37 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 1867,
+ 'downloader/request_count': 8,
+ 'downloader/request_method_count/GET': 8,
+ 'downloader/response_bytes': 449298,
+ 'downloader/response_count': 8,
+ 'downloader/response_status_count/200': 7,
+ 'downloader/response_status_count/404': 1,
+ 'ecommerce/demoblaze/cards': 15,
+ 'ecommerce/demoblaze/laptops/cards': 6,
+ 'ecommerce/demoblaze/monitors/cards': 2,
+ 'ecommerce/demoblaze/pages': 3,
+ 'ecommerce/demoblaze/phones/cards': 7,
+ 'ecommerce/demoblaze/yielded': 15,
+ 'ecommerce/webscraper/cards': 147,
+ 'ecommerce/webscraper/laptops/cards': 117,
+ 'ecommerce/webscraper/pages': 26,
+ 'ecommerce/webscraper/phones/cards': 9,
+ 'ecommerce/webscraper/tablets/cards': 21,
+ 'ecommerce/webscraper/yielded': 147,
+ 'elapsed_time_seconds': 419.992008,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 13, 19, 51, 37, 314538, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 162,
+ 'items_per_minute': None,
+ 'log_count/INFO': 60,
+ 'pipeline/cleaning/processed': 162,
+ 'pipeline/duplicates/unique': 162,
+ 'pipeline/validation/accepted': 162,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 6,
+ 'playwright/page_count/max_concurrent': 2,
+ 'playwright/request_count': 172,
+ 'playwright/request_count/method/GET': 154,
+ 'playwright/request_count/method/POST': 18,
+ 'playwright/request_count/navigation': 6,
+ 'playwright/request_count/resource_type/document': 6,
+ 'playwright/request_count/resource_type/fetch': 12,
+ 'playwright/request_count/resource_type/font': 9,
+ 'playwright/request_count/resource_type/image': 76,
+ 'playwright/request_count/resource_type/script': 33,
+ 'playwright/request_count/resource_type/stylesheet': 18,
+ 'playwright/request_count/resource_type/xhr': 18,
+ 'playwright/response_count': 172,
+ 'playwright/response_count/method/GET': 154,
+ 'playwright/response_count/method/POST': 18,
+ 'playwright/response_count/resource_type/document': 6,
+ 'playwright/response_count/resource_type/fetch': 12,
+ 'playwright/response_count/resource_type/font': 9,
+ 'playwright/response_count/resource_type/image': 76,
+ 'playwright/response_count/resource_type/script': 33,
+ 'playwright/response_count/resource_type/stylesheet': 18,
+ 'playwright/response_count/resource_type/xhr': 18,
+ 'response_received_count': 8,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 2,
+ 'robotstxt/response_count': 2,
+ 'robotstxt/response_status_count/200': 1,
+ 'robotstxt/response_status_count/404': 1,
+ 'scheduler/dequeued': 6,
+ 'scheduler/dequeued/memory': 6,
+ 'scheduler/enqueued': 6,
+ 'scheduler/enqueued/memory': 6,
+ 'start_time': datetime.datetime(2026, 12, 13, 19, 44, 37, 322530, tzinfo=datetime.timezone.utc)}
+2026-12-14 00:51:37 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-14 00:51:37 [scrapy-playwright] INFO: Closing download handler
+2026-12-14 00:51:38 [scrapy-playwright] INFO: Closing download handler
+2026-12-14 00:51:38 [scrapy-playwright] INFO: Closing browser

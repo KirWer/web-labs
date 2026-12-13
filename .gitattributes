@@ -1,0 +1,8 @@
+# Preserve exact bytes of experimental datasets
+lab4/results/*.json -text whitespace=cr-at-eol
+lab4/results/*.csv -text whitespace=cr-at-eol
+lab4/data/samples/*.json -text whitespace=cr-at-eol
+lab4/data/samples/*.csv -text whitespace=cr-at-eol
+
+# Binary images
+*.png binary

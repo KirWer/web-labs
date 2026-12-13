@@ -40,3 +40,7 @@ results/*_smoke.csv
 
 # Temporary logs
 results/logs/*.log
+
+# Preserve final experiment logs for reproducibility
+!results/logs/news.log
+!results/logs/products.log

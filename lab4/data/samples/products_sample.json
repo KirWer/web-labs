@@ -1,0 +1,112 @@
+[
+  {
+    "title": "sony vaio i5",
+    "price": 790.0,
+    "currency": "USD",
+    "url": "https://www.demoblaze.com/prod.html?idp_=8",
+    "description": "sony is so confident that the vaio s is a superior ultraportable laptop that the company proudly compares the notebook to apple's 13-inch macbook pro. and in a lot of ways this notebook is better, thanks to a lighter weight.",
+    "category": "laptops",
+    "store": "demoblaze",
+    "collected_at": "2026-12-13T19:46:02.348635+00:00",
+    "rating": null
+  },
+  {
+    "title": "apple monitor 24",
+    "price": 400.0,
+    "currency": "USD",
+    "url": "https://www.demoblaze.com/prod.html?idp_=10",
+    "description": "led cinema display features a 27-inch glossy led-backlit tft active-matrix lcd display with ips technology and an optimum resolution of 2560x1440. it has a 178 degree horizontal and vertical viewing angle, a \"typical\" brightness of 375 cd/m2, contrast ratio of 1000:1, and a 12 ms response time.",
+    "category": "monitors",
+    "store": "demoblaze",
+    "collected_at": "2026-12-13T19:47:17.336355+00:00",
+    "rating": null
+  },
+  {
+    "title": "samsung galaxy s6",
+    "price": 360.0,
+    "currency": "USD",
+    "url": "https://www.demoblaze.com/prod.html?idp_=1",
+    "description": "the samsung galaxy s6 is powered by 1.5ghz octa-core samsung exynos 7420 processor and it comes with 3gb of ram. the phone packs 32gb of internal storage cannot be expanded.",
+    "category": "phones",
+    "store": "demoblaze",
+    "collected_at": "2026-12-13T19:45:52.348991+00:00",
+    "rating": null
+  },
+  {
+    "title": "asus vivobook x441na-ga190",
+    "price": 295.99,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/60",
+    "description": "asus vivobook x441na-ga190 chocolate black, 14\", celeron n3450, 4gb, 128gb ssd, endless os, eng kbd",
+    "category": "laptops",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:54.086543+00:00",
+    "rating": null
+  },
+  {
+    "title": "nokia 123",
+    "price": 24.99,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/1",
+    "description": "7 day battery",
+    "category": "phones",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:57.187030+00:00",
+    "rating": null
+  },
+  {
+    "title": "lenovo ideatab",
+    "price": 69.99,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/10",
+    "description": "7\" screen, android",
+    "category": "tablets",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:46:09.437386+00:00",
+    "rating": null
+  },
+  {
+    "title": "prestigio smartbook 133s dark grey",
+    "price": 299.0,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/61",
+    "description": "prestigio smartbook 133s dark grey, 13.3\" fhd ips, celeron n3350 1.1ghz, 4gb, 32gb, windows 10 pro + office 365 1 gadam",
+    "category": "laptops",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:54.089546+00:00",
+    "rating": null
+  },
+  {
+    "title": "prestigio smartbook 133s gold",
+    "price": 299.0,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/62",
+    "description": "prestigio smartbook 133s gold, 13.3\" fhd ips, celeron n3350 1.1ghz, 4gb, 32gb, windows 10 pro + office 365 1 gadam",
+    "category": "laptops",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:54.091048+00:00",
+    "rating": null
+  },
+  {
+    "title": "aspire e1-510",
+    "price": 306.99,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/32",
+    "description": "15.6\", pentium n3520 2.16ghz, 4gb, 500gb, linux",
+    "category": "laptops",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:54.092549+00:00",
+    "rating": null
+  },
+  {
+    "title": "lenovo v110-15iap",
+    "price": 321.94,
+    "currency": "USD",
+    "url": "https://webscraper.io/test-sites/e-commerce/ajax/product/63",
+    "description": "lenovo v110-15iap, 15.6\" hd, celeron n3350 1.1ghz, 4gb, 128gb ssd, windows 10 home",
+    "category": "laptops",
+    "store": "webscraper",
+    "collected_at": "2026-12-13T19:44:54.095059+00:00",
+    "rating": null
+  }
+]
