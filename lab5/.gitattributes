@@ -1,0 +1,25 @@
+# Preserve exact bytes of collected datasets
+data/raw/**/*.json -text
+data/raw/**/*.csv -text
+
+# Preserve exact bytes of processed datasets
+data/processed/**/*.json -text
+data/processed/**/*.csv -text
+
+# Preserve exact bytes of sample datasets
+data/samples/**/*.json -text
+data/samples/**/*.csv -text
+
+# Binary artifacts
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.docx binary
+*.pdf binary
+*.npz binary
+*.npy binary
+*.pkl binary
+*.joblib binary
+# Preserve raw data checksums and allow CRLF
+data/raw/**/*.json whitespace=cr-at-eol
+data/raw/**/*.csv whitespace=cr-at-eol
