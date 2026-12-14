@@ -1,0 +1,1069 @@
+[
+  {
+    "city_id": "berezniki",
+    "site": "rting.ru",
+    "dishes": [
+      "паста",
+      "стейк",
+      "суши",
+      "том-ям",
+      "шаурма"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "beerhouse-kazan.ru",
+    "dishes": [
+      "балиш",
+      "бефстроганов",
+      "борщ",
+      "вак-балиш",
+      "котлета",
+      "пельмени",
+      "пирожки",
+      "расстегаи",
+      "уха",
+      "чак-чак",
+      "щи",
+      "эчпочмак"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "dobraya.su",
+    "dishes": [
+      "гуляш",
+      "омлет",
+      "паста",
+      "плов",
+      "самса",
+      "сырники",
+      "харчо"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "eniem-ashlary.ru",
+    "dishes": [
+      "бифштекс",
+      "жюльен",
+      "оливье",
+      "плов",
+      "цезарь",
+      "чак-чак",
+      "чизкейк"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "extraproject.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "kazan",
+    "site": "go.kzn.ru",
+    "dishes": [
+      "бешбармак",
+      "губадия",
+      "кыстыбый",
+      "пирожки",
+      "талкыш калеве",
+      "чак-чак",
+      "эчпочмак"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "refettorio.cafe",
+    "dishes": [
+      "картофель фри",
+      "пицца"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "tat-mak.ru",
+    "dishes": [
+      "пицца",
+      "том-ям"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "timeout.ru",
+    "dishes": [
+      "голубцы",
+      "губадия",
+      "гуляш",
+      "кыстыбый",
+      "манты",
+      "оливье",
+      "паста",
+      "пельмени",
+      "перемяч",
+      "суши",
+      "уха",
+      "эчпочмак"
+    ]
+  },
+  {
+    "city_id": "kazan",
+    "site": "timerhan-kazan.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "khabarovsk",
+    "site": "haribu.rest",
+    "dishes": [
+      "том-ям"
+    ]
+  },
+  {
+    "city_id": "khabarovsk",
+    "site": "korea27.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "khabarovsk",
+    "site": "lugarest.ru",
+    "dishes": [
+      "стейк"
+    ]
+  },
+  {
+    "city_id": "khabarovsk",
+    "site": "timeout.ru",
+    "dishes": [
+      "блины",
+      "драники",
+      "карпаччо",
+      "котлета",
+      "уха"
+    ]
+  },
+  {
+    "city_id": "kudymkar",
+    "site": "parmaday.ru",
+    "dishes": [
+      "омлет",
+      "пирожки",
+      "пистики",
+      "посикунчики",
+      "рыбный пирог",
+      "черина́нь"
+    ]
+  },
+  {
+    "city_id": "kudymkar",
+    "site": "perm.aif.ru",
+    "dishes": [
+      "пельмени",
+      "пирожки",
+      "шаньги"
+    ]
+  },
+  {
+    "city_id": "kudymkar",
+    "site": "ru.wikivoyage.org",
+    "dishes": [
+      "бургер",
+      "пельмени",
+      "пицца",
+      "роллы"
+    ]
+  },
+  {
+    "city_id": "kungur",
+    "site": "origami-rolls.ru",
+    "dishes": [
+      "роллы",
+      "суши"
+    ]
+  },
+  {
+    "city_id": "kungur",
+    "site": "takara-kungur.ru",
+    "dishes": [
+      "бургер",
+      "картофель фри",
+      "кимчи",
+      "медовик",
+      "окономияки",
+      "оливье",
+      "омлет",
+      "пицца",
+      "поке",
+      "рамен",
+      "роллы",
+      "соба",
+      "солянка",
+      "суши",
+      "удон",
+      "фунчоза",
+      "цезарь",
+      "чаофань",
+      "чизкейк"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "cafe-pushkin.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "moscow",
+    "site": "cafemumu.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "moscow",
+    "site": "chaihona.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "moscow",
+    "site": "goodman.ru",
+    "dishes": [
+      "картофель фри",
+      "стейк"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "grabli.ru",
+    "dishes": [
+      "солянка"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "kolbasoff.su",
+    "dishes": [
+      "бургер"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "korchma.ru",
+    "dishes": [
+      "блины",
+      "вареники",
+      "пельмени",
+      "пирожки",
+      "шашлык",
+      "шницель"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "papajohns.ru",
+    "dishes": [
+      "пицца",
+      "роллы"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "stolle.ru",
+    "dishes": [
+      "бефстроганов",
+      "бифштекс",
+      "блины",
+      "борщ",
+      "бургер",
+      "вареники",
+      "картофель фри",
+      "кимчи",
+      "котлета",
+      "кулебяка",
+      "курник",
+      "оливье",
+      "омлет",
+      "паста",
+      "пельмени",
+      "плов",
+      "рыбный пирог",
+      "сырники",
+      "том-ям",
+      "уха",
+      "цезарь",
+      "щи"
+    ]
+  },
+  {
+    "city_id": "moscow",
+    "site": "turandot-palace.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "moscow",
+    "site": "vedomosti.ru",
+    "dishes": [
+      "бургер",
+      "калач",
+      "оливье",
+      "пицца",
+      "суши",
+      "холодец",
+      "щи"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "biblioteca-nn.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "fonoteca-nn.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "hutorokrest.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "mamadomann.ru",
+    "dishes": [
+      "борщ",
+      "вареники",
+      "оливье",
+      "пельмени",
+      "холодец"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "mirpizzy.com",
+    "dishes": [
+      "паста",
+      "пицца",
+      "том-ям",
+      "цезарь"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "molokocafe.ru",
+    "dishes": [
+      "винегрет",
+      "драники",
+      "пельмени"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "negronibar.ru",
+    "dishes": [
+      "ризотто",
+      "тартар"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "pirnnov.ru",
+    "dishes": [
+      "блины",
+      "борщ",
+      "бургер",
+      "вареники",
+      "драники",
+      "карбонара",
+      "котлета",
+      "лагман",
+      "омлет",
+      "паста",
+      "пельмени",
+      "пицца",
+      "ризотто",
+      "стейк",
+      "сырники",
+      "уха",
+      "холодец"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "samurai.ru",
+    "dishes": [
+      "бургер",
+      "котлета",
+      "пельмени",
+      "роллы",
+      "суши"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "shaurma-best.ru",
+    "dishes": [
+      "бургер",
+      "люля-кебаб",
+      "пицца",
+      "хачапури",
+      "цезарь",
+      "шаурма",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "tripal.ru",
+    "dishes": [
+      "блины",
+      "пельмени",
+      "пирожки"
+    ]
+  },
+  {
+    "city_id": "nizhny_novgorod",
+    "site": "vhachapuri.ru",
+    "dishes": [
+      "хачапури"
+    ]
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "baranjar.ru",
+    "dishes": [
+      "бефстроганов",
+      "борщ",
+      "голубцы",
+      "картофель фри",
+      "котлета",
+      "лагман",
+      "люля-кебаб",
+      "манты",
+      "наполеон",
+      "пельмени",
+      "плов",
+      "самса",
+      "стейк",
+      "хачапури",
+      "хинкали",
+      "цезарь",
+      "чак-чак",
+      "чебуреки",
+      "шашлык",
+      "шурпа"
+    ]
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "bg.ru",
+    "dishes": [
+      "беляши",
+      "вареники",
+      "гаспачо",
+      "пельмени",
+      "пирожки",
+      "том-ям",
+      "фо-бо",
+      "хумус"
+    ]
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "biblioteka.cafe",
+    "dishes": []
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "hyggecoffee.ru",
+    "dishes": [
+      "омлет",
+      "поке"
+    ]
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "kardamon.ru",
+    "dishes": [
+      "хумус",
+      "шаурма"
+    ]
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "skomorohi.su",
+    "dishes": []
+  },
+  {
+    "city_id": "novosibirsk",
+    "site": "vilka-lozhka.ru",
+    "dishes": [
+      "цезарь"
+    ]
+  },
+  {
+    "city_id": "perm",
+    "site": "halvaperm.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "perm",
+    "site": "permkuhnya.ru",
+    "dishes": [
+      "бифштекс",
+      "борщ",
+      "пельмени",
+      "пирожки",
+      "посикунчики",
+      "холодец",
+      "яйцо пашот"
+    ]
+  },
+  {
+    "city_id": "perm",
+    "site": "restzlatibor.ru",
+    "dishes": [
+      "бургер",
+      "паста",
+      "чевапчичи",
+      "шницель"
+    ]
+  },
+  {
+    "city_id": "perm",
+    "site": "veya.su",
+    "dishes": [
+      "вареники",
+      "котлета",
+      "пельмени",
+      "пирожки",
+      "пистики",
+      "посикунчики",
+      "пряники",
+      "стейк",
+      "строганина",
+      "уха",
+      "хачапури",
+      "шаньги"
+    ]
+  },
+  {
+    "city_id": "perm",
+    "site": "visitperm.ru",
+    "dishes": [
+      "пирожки",
+      "посикунчики"
+    ]
+  },
+  {
+    "city_id": "perm",
+    "site": "xn--d1aidglabi1a0h.xn--p1ai",
+    "dishes": []
+  },
+  {
+    "city_id": "perm",
+    "site": "zlatahusa.rest",
+    "dishes": [
+      "вепрево колено",
+      "свичкова"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "ado-auto.ru",
+    "dishes": [
+      "пицца"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "blog.ostrovok.ru",
+    "dishes": [
+      "блины",
+      "вареники",
+      "драники",
+      "калитки",
+      "котлета",
+      "пирожки",
+      "рагу",
+      "уха",
+      "чебуреки"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "dietro-le-quinta.ru",
+    "dishes": [
+      "винегрет",
+      "драники",
+      "карбонара",
+      "котлета",
+      "лазанья",
+      "омлет",
+      "паста",
+      "пицца",
+      "ризотто",
+      "стейк",
+      "тартар",
+      "тирамису",
+      "цезарь",
+      "чизкейк",
+      "яйцо пашот"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "fregatfamily.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "krutilkasushi.ru",
+    "dishes": [
+      "роллы",
+      "суши"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "pizzahod.ru",
+    "dishes": [
+      "блины",
+      "бургер",
+      "жюльен",
+      "карбонара",
+      "картофель фри",
+      "наггетсы",
+      "пицца",
+      "роллы",
+      "уха",
+      "цезарь"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "severnaya.info",
+    "dishes": [
+      "голубцы",
+      "калитки",
+      "уха"
+    ]
+  },
+  {
+    "city_id": "petrozavodsk",
+    "site": "veya.su",
+    "dishes": [
+      "калитки",
+      "уха"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "british-bakery.ru",
+    "dishes": [
+      "круассан",
+      "наполеон",
+      "цезарь",
+      "эклер"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "evrasia.rest",
+    "dishes": [
+      "бургер",
+      "пицца",
+      "поке",
+      "суши"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "hachoipuri.ru",
+    "dishes": [
+      "хачапури",
+      "хинкали",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "mamaroma.ru",
+    "dishes": [
+      "паста",
+      "пицца"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "ollis.ru",
+    "dishes": [
+      "картофель фри",
+      "люля-кебаб",
+      "наггетсы",
+      "омлет",
+      "паста",
+      "пицца",
+      "поке",
+      "роллы",
+      "суши",
+      "удон",
+      "хачапури",
+      "хинкали",
+      "цезарь"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "pekarniya-argo.ru",
+    "dishes": [
+      "пирожки",
+      "пицца",
+      "хачапури"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "puberty-spb.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "stroganoffgroup.ru",
+    "dishes": [
+      "котлета",
+      "стейк"
+    ]
+  },
+  {
+    "city_id": "saint_petersburg",
+    "site": "stroganoffsteakhouse.ru",
+    "dishes": [
+      "стейк"
+    ]
+  },
+  {
+    "city_id": "solikamsk",
+    "site": "oscarcafe.ru",
+    "dishes": [
+      "борщ",
+      "драники",
+      "жюльен",
+      "карбонара",
+      "картофель фри",
+      "котлета",
+      "наггетсы",
+      "паста",
+      "пельмени",
+      "пицца",
+      "рагу",
+      "рамен",
+      "роллы",
+      "ростбиф",
+      "соба",
+      "солянка",
+      "стейк",
+      "том-ям",
+      "удон",
+      "яйцо пашот"
+    ]
+  },
+  {
+    "city_id": "solikamsk",
+    "site": "restaurantguru.ru",
+    "dishes": [
+      "борщ",
+      "гуляш",
+      "котлета",
+      "пицца",
+      "солянка"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "bigchefufa.ru",
+    "dishes": [
+      "пицца",
+      "плов",
+      "чизкейк",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "daskogroup.com",
+    "dishes": [
+      "харчо"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "gastronom.ru",
+    "dishes": [
+      "балиш",
+      "бешбармак",
+      "борщ",
+      "вареники",
+      "котлета",
+      "курник",
+      "кыстыбый",
+      "манты",
+      "паста",
+      "пельмени",
+      "пирожки",
+      "пицца",
+      "поке",
+      "рагу",
+      "рамен",
+      "ризотто",
+      "роллы",
+      "суши",
+      "сырники",
+      "тартар",
+      "тирамису",
+      "уха",
+      "хинкали",
+      "хумус",
+      "чизкейк",
+      "шурпа"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "ldgr.ru",
+    "dishes": [
+      "борщ",
+      "бургер",
+      "омлет",
+      "паста",
+      "пельмени",
+      "пицца",
+      "плов",
+      "поке",
+      "роллы",
+      "стейк",
+      "суши",
+      "сырники",
+      "хачапури",
+      "хинкали",
+      "чебуреки",
+      "чизкейк",
+      "шашлык",
+      "щи"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "sobaka.ru",
+    "dishes": [
+      "бургер",
+      "стейк",
+      "тартар",
+      "чак-чак",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "travel.ru",
+    "dishes": [
+      "бешбармак",
+      "манты",
+      "пирожки",
+      "самса",
+      "суши",
+      "чак-чак"
+    ]
+  },
+  {
+    "city_id": "ufa",
+    "site": "xn----7sbabsmsglv2b3aeo.xn--p1ai",
+    "dishes": []
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "chaletvl.ru",
+    "dishes": [
+      "паста",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "jonkavl.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "pizza-vl.ru",
+    "dishes": [
+      "бефстроганов",
+      "бифштекс",
+      "карбонара",
+      "картофель фри",
+      "котлета",
+      "медовик",
+      "наггетсы",
+      "наполеон",
+      "омлет",
+      "паста",
+      "пельмени",
+      "пицца",
+      "роллы",
+      "солянка",
+      "сырники",
+      "том-ям",
+      "цезарь",
+      "чизкейк"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "sladkovl.ru",
+    "dishes": []
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "tokyo-bar.ru",
+    "dishes": [
+      "роллы",
+      "суши"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "travelto.ru",
+    "dishes": [
+      "карпаччо",
+      "кимчи",
+      "пельмени",
+      "пирожки",
+      "пян-се",
+      "скоблянка",
+      "солянка",
+      "уха"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "visit-primorye.ru",
+    "dishes": [
+      "кимчи",
+      "пян-се",
+      "рамен",
+      "фо-бо"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "vl.pizza-prosto.ru",
+    "dishes": [
+      "картофель фри",
+      "наггетсы",
+      "омлет",
+      "пицца",
+      "пончики",
+      "сырники",
+      "том-ям",
+      "цезарь",
+      "чизкейк"
+    ]
+  },
+  {
+    "city_id": "vladivostok",
+    "site": "vladivostok1.ru",
+    "dishes": [
+      "блины",
+      "кимчи",
+      "паста",
+      "пельмени",
+      "пирожки",
+      "пончики",
+      "пян-се",
+      "роллы",
+      "суши",
+      "фо-бо",
+      "хинкали"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "e1.ru",
+    "dishes": [
+      "бургер",
+      "голубцы",
+      "котлета",
+      "кундюмы",
+      "пельмени",
+      "пирожки",
+      "посикунчики",
+      "расстегаи",
+      "тартар",
+      "шаньги"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "kulinarialux.ru",
+    "dishes": [
+      "вареники",
+      "пельмени",
+      "тирамису"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "marinshotels.ru",
+    "dishes": [
+      "пельмени",
+      "пирожки",
+      "шаньги"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "nigora.ru",
+    "dishes": [
+      "долма",
+      "лагман",
+      "люля-кебаб",
+      "манты",
+      "окрошка",
+      "пельмени",
+      "плов",
+      "самса",
+      "уха",
+      "шашлык",
+      "шурпа"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "panpizza.ru",
+    "dishes": [
+      "пицца"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "restoranoasis.ru",
+    "dishes": [
+      "хинкали",
+      "шашлык"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "stolle.ru",
+    "dishes": [
+      "курник",
+      "пельмени",
+      "пирожки"
+    ]
+  },
+  {
+    "city_id": "yekaterinburg",
+    "site": "xn----7sbezmgx1bwa.xn--p1ai",
+    "dishes": [
+      "жюльен",
+      "паста",
+      "пицца"
+    ]
+  }
+]

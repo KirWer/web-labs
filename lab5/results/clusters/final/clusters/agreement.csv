@@ -1,0 +1,4 @@
+﻿method_a,method_b,ari
+kmeans,ward,1.0
+kmeans,spectral,0.6268656716417911
+ward,spectral,0.6268656716417911

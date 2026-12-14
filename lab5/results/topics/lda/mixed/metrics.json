@@ -1,0 +1,82 @@
+{
+  "dataset": "mixed",
+  "method": "lda",
+  "input_sha256": "dfac226afd72cb9a655382fbbf0b62c44c28142a5aff49ce6fc3b25c67900af1",
+  "vectorizer_config": {
+    "max_features": null,
+    "min_df": 2,
+    "max_df": 0.95
+  },
+  "matrix_statistics": {
+    "documents": 826,
+    "features": 4013,
+    "nonzero_elements": 27687,
+    "zero_elements": 3287051,
+    "density": 0.008352696351868534,
+    "sparsity": 0.9916473036481315,
+    "empty_rows": 0,
+    "mean_nonzero_per_document": 33.51937046004843,
+    "sparse_memory_bytes": 335552,
+    "dense_memory_bytes": 26517904
+  },
+  "metrics": {
+    "n_documents": 826,
+    "n_features": 4013,
+    "n_topics": 10,
+    "n_iterations": 100,
+    "max_iter": 100,
+    "random_state": 42,
+    "learning_method": "batch",
+    "log_likelihood": -270705.9393032418,
+    "perplexity": 2718.8902060375462,
+    "mean_dominant_probability": 0.787474458587765,
+    "dominant_topic_counts": [
+      77,
+      110,
+      76,
+      66,
+      56,
+      145,
+      61,
+      60,
+      132,
+      43
+    ],
+    "mean_topic_probabilities": [
+      0.09553636016340583,
+      0.12913546045328456,
+      0.09386465384091291,
+      0.07881040541213938,
+      0.07162104958436243,
+      0.1466325377111968,
+      0.08166672621995814,
+      0.07546878223855173,
+      0.16182065391406467,
+      0.0654433704621238
+    ],
+    "unused_dominant_topics": 0
+  },
+  "elapsed_seconds": 10.39,
+  "files": {
+    "topics.json": {
+      "bytes": 9473,
+      "sha256": "bfb71d2863f3b75eee84fd587a9be78ea412dd904c33706af2c21b3d2495d589"
+    },
+    "topic_words.csv": {
+      "bytes": 3677,
+      "sha256": "968fd76f0d1ee946012e839ba25e68880f4c0fdddd4491077a60b2ffd0ef1868"
+    },
+    "document_topics.csv": {
+      "bytes": 223459,
+      "sha256": "a58b7c9eb33bf24280d6242b86ccd81ca5a230e4285461b96f40a744bd87026b"
+    },
+    "vocabulary.json": {
+      "bytes": 83657,
+      "sha256": "2388339dc92433092170f38d923f329b80eaf045757dd0ee8d22bcbece49867b"
+    },
+    "matrices.npz": {
+      "bytes": 298737,
+      "sha256": "39fea07ef3ebf185aafbaf01d7cbd72c9ac9d6aec05417fe0f0db6ec0b883da5"
+    }
+  }
+}

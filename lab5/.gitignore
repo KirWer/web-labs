@@ -50,3 +50,16 @@ results/smoke/
 data/tmp/
 # Local archives
 *.zip
+
+# Local collected corpora
+/data/raw/news/
+/data/raw/products/
+/data/processed/
+
+# Intermediate clustering experiments
+/results/clusters/preliminary/
+/results/clusters/pipeline_preliminary/
+/results/clusters/pipeline_revision/
+/results/clusters/reproduction_check/
+/results/clusters/reviewed/
+/results/plots/clusters/

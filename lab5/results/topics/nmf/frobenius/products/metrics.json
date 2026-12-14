@@ -1,0 +1,92 @@
+{
+  "dataset": "products",
+  "method": "nmf",
+  "variant": "frobenius",
+  "weight_type": "normalized_nmf_weights",
+  "input_sha256": "cc9dd46f90b600a76f1e6ee7c47d73db77e7ed120b9c53c525617a5af9415f33",
+  "vectorizer_config": {
+    "max_features": 1000,
+    "min_df": 1,
+    "max_df": 0.95
+  },
+  "matrix_statistics": {
+    "documents": 326,
+    "features": 1000,
+    "nonzero_elements": 3928,
+    "zero_elements": 322072,
+    "density": 0.012049079754601228,
+    "sparsity": 0.9879509202453988,
+    "empty_rows": 0,
+    "mean_nonzero_per_document": 12.049079754601227,
+    "sparse_memory_bytes": 48444,
+    "dense_memory_bytes": 2608000
+  },
+  "metrics": {
+    "variant": "frobenius",
+    "n_documents": 326,
+    "n_features": 1000,
+    "n_topics": 10,
+    "n_iterations": 41,
+    "max_iter": 2000,
+    "random_state": 42,
+    "init": "nndsvda",
+    "solver": "cd",
+    "beta_loss": "frobenius",
+    "converged": true,
+    "convergence_warnings": [],
+    "reconstruction_error": 16.02092750349924,
+    "frobenius_error": 16.020927503499244,
+    "relative_frobenius_error": 0.8873171082137257,
+    "mean_dominant_probability": 0.8152690304953688,
+    "dominant_topic_counts": [
+      19,
+      19,
+      16,
+      11,
+      18,
+      149,
+      14,
+      48,
+      19,
+      13
+    ],
+    "mean_topic_probabilities": [
+      0.06558259596224063,
+      0.05867131517189777,
+      0.04503712738812338,
+      0.03582105489032848,
+      0.05657593000214591,
+      0.43770950049408675,
+      0.04212974807567655,
+      0.16495911229249363,
+      0.05350267557912008,
+      0.040010940143886856
+    ],
+    "unused_dominant_topics": 0,
+    "unassigned_documents": 0,
+    "empty_topics": 0
+  },
+  "elapsed_seconds": 0.016,
+  "files": {
+    "topics.json": {
+      "bytes": 8917,
+      "sha256": "62fc9727a59f5a014555b0968c4191151da0f8cb3608b1e1354ce92c347c5528"
+    },
+    "topic_words.csv": {
+      "bytes": 3121,
+      "sha256": "46db095699ea8605807ead3c465d59cb03710772b8a701f4ddf5d8d4dc9159af"
+    },
+    "document_topics.csv": {
+      "bytes": 55861,
+      "sha256": "cda37632d959b7fed2e71d245ddce92ece1fe73bfaf82ed0bc8d71bdee2d5e58"
+    },
+    "vocabulary.json": {
+      "bytes": 12984,
+      "sha256": "7d8c4f9e59799f23c4bf2137d9ceb6b6a764ce339ad01bdf78bd4d74a0fa915f"
+    },
+    "matrices.npz": {
+      "bytes": 58857,
+      "sha256": "7809df1b7116c678b18a116f8db90e41120ef9f998764599294769440ca318bc"
+    }
+  }
+}

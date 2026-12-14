@@ -1,0 +1,452 @@
+[
+  {
+    "topic_id": 0,
+    "words": [
+      {
+        "word": "add",
+        "weight": 0.04073179645728598
+      },
+      {
+        "word": "dress",
+        "weight": 0.03858348118902119
+      },
+      {
+        "word": "color",
+        "weight": 0.029346990365363215
+      },
+      {
+        "word": "touch",
+        "weight": 0.025231565694487666
+      },
+      {
+        "word": "perfect",
+        "weight": 0.017966650249547706
+      },
+      {
+        "word": "yellow",
+        "weight": 0.017966358952027202
+      },
+      {
+        "word": "playful",
+        "weight": 0.015021042021228689
+      },
+      {
+        "word": "wardrobe",
+        "weight": 0.014619236379367859
+      },
+      {
+        "word": "frock",
+        "weight": 0.012075755598724354
+      },
+      {
+        "word": "party",
+        "weight": 0.01207575530351435
+      }
+    ]
+  },
+  {
+    "topic_id": 1,
+    "words": [
+      {
+        "word": "plant",
+        "weight": 0.02114736542402587
+      },
+      {
+        "word": "screen",
+        "weight": 0.015190795972632754
+      },
+      {
+        "word": "add",
+        "weight": 0.015190483995694816
+      },
+      {
+        "word": "photo",
+        "weight": 0.012212009377930863
+      },
+      {
+        "word": "perfect",
+        "weight": 0.01221198409177666
+      },
+      {
+        "word": "snack",
+        "weight": 0.012211941690264811
+      },
+      {
+        "word": "laptop",
+        "weight": 0.012211928841509623
+      },
+      {
+        "word": "green",
+        "weight": 0.012211884095123473
+      },
+      {
+        "word": "pepper",
+        "weight": 0.01221185890602796
+      },
+      {
+        "word": "apple",
+        "weight": 0.012211801381848558
+      }
+    ]
+  },
+  {
+    "topic_id": 2,
+    "words": [
+      {
+        "word": "black",
+        "weight": 0.0389416946873507
+      },
+      {
+        "word": "design",
+        "weight": 0.01902401133770906
+      },
+      {
+        "word": "blue",
+        "weight": 0.015383973300518803
+      },
+      {
+        "word": "stylish",
+        "weight": 0.014965052184844526
+      },
+      {
+        "word": "make",
+        "weight": 0.014287568359309099
+      },
+      {
+        "word": "kitchen",
+        "weight": 0.013968765954430288
+      },
+      {
+        "word": "shirt",
+        "weight": 0.012862121291449926
+      },
+      {
+        "word": "versatile",
+        "weight": 0.0118554423054834
+      },
+      {
+        "word": "tool",
+        "weight": 0.011741646335451035
+      },
+      {
+        "word": "sophistication",
+        "weight": 0.010340125321968987
+      }
+    ]
+  },
+  {
+    "topic_id": 3,
+    "words": [
+      {
+        "word": "gl",
+        "weight": 0.034497909572459975
+      },
+      {
+        "word": "design",
+        "weight": 0.027758771926101124
+      },
+      {
+        "word": "rog",
+        "weight": 0.024043997622669046
+      },
+      {
+        "word": "strix",
+        "weight": 0.024043997622669046
+      },
+      {
+        "word": "woman",
+        "weight": 0.02012558546106805
+      },
+      {
+        "word": "black",
+        "weight": 0.017418953674872985
+      },
+      {
+        "word": "feature",
+        "weight": 0.01538126091463029
+      },
+      {
+        "word": "classic",
+        "weight": 0.015038776883494927
+      },
+      {
+        "word": "gc",
+        "weight": 0.012096656611718241
+      },
+      {
+        "word": "legion",
+        "weight": 0.012096606304208488
+      }
+    ]
+  },
+  {
+    "topic_id": 4,
+    "words": [
+      {
+        "word": "baseball",
+        "weight": 0.02494538389164435
+      },
+      {
+        "word": "thinkpad",
+        "weight": 0.020668930680694524
+      },
+      {
+        "word": "black",
+        "weight": 0.02030031519747244
+      },
+      {
+        "word": "grey",
+        "weight": 0.017193852401171123
+      },
+      {
+        "word": "design",
+        "weight": 0.017164756318551147
+      },
+      {
+        "word": "eng",
+        "weight": 0.015386457206533892
+      },
+      {
+        "word": "blue",
+        "weight": 0.011615782206677461
+      },
+      {
+        "word": "acer",
+        "weight": 0.011615757466337214
+      },
+      {
+        "word": "portege",
+        "weight": 0.011615755704826116
+      },
+      {
+        "word": "toshiba",
+        "weight": 0.011615755704826116
+      }
+    ]
+  },
+  {
+    "topic_id": 5,
+    "words": [
+      {
+        "word": "apple",
+        "weight": 0.029331180817806106
+      },
+      {
+        "word": "versatile",
+        "weight": 0.018554331362743617
+      },
+      {
+        "word": "kitchen",
+        "weight": 0.01612545102990497
+      },
+      {
+        "word": "convenient",
+        "weight": 0.014941593661408199
+      },
+      {
+        "word": "perfect",
+        "weight": 0.013097009366137249
+      },
+      {
+        "word": "design",
+        "weight": 0.011493083268925139
+      },
+      {
+        "word": "hand",
+        "weight": 0.011252284307011478
+      },
+      {
+        "word": "various",
+        "weight": 0.01018011273952847
+      },
+      {
+        "word": "charger",
+        "weight": 0.009407651863883
+      },
+      {
+        "word": "blender",
+        "weight": 0.009407646953722593
+      }
+    ]
+  },
+  {
+    "topic_id": 6,
+    "words": [
+      {
+        "word": "na",
+        "weight": 0.026548247783636843
+      },
+      {
+        "word": "vivobook",
+        "weight": 0.023878995008459258
+      },
+      {
+        "word": "red",
+        "weight": 0.017879828789266004
+      },
+      {
+        "word": "air",
+        "weight": 0.01777192807736072
+      },
+      {
+        "word": "shirt",
+        "weight": 0.015577941145219924
+      },
+      {
+        "word": "sneaker",
+        "weight": 0.015577903799770804
+      },
+      {
+        "word": "chocolate",
+        "weight": 0.01338381181130898
+      },
+      {
+        "word": "vivo",
+        "weight": 0.013383766809484048
+      },
+      {
+        "word": "kbd",
+        "weight": 0.012638401133132653
+      },
+      {
+        "word": "stylish",
+        "weight": 0.011873096871352181
+      }
+    ]
+  },
+  {
+    "topic_id": 7,
+    "words": [
+      {
+        "word": "acer",
+        "weight": 0.04700187194684183
+      },
+      {
+        "word": "feature",
+        "weight": 0.032095606604529
+      },
+      {
+        "word": "display",
+        "weight": 0.02287635801095804
+      },
+      {
+        "word": "galaxy",
+        "weight": 0.021757931111245247
+      },
+      {
+        "word": "performance",
+        "weight": 0.020511730264104112
+      },
+      {
+        "word": "smartphone",
+        "weight": 0.018151637072472727
+      },
+      {
+        "word": "design",
+        "weight": 0.016396588960854684
+      },
+      {
+        "word": "offer",
+        "weight": 0.014579541857736562
+      },
+      {
+        "word": "samsung",
+        "weight": 0.01454536235090724
+      },
+      {
+        "word": "camera",
+        "weight": 0.01328105733116404
+      }
+    ]
+  },
+  {
+    "topic_id": 8,
+    "words": [
+      {
+        "word": "gb",
+        "weight": 0.1807887809118014
+      },
+      {
+        "word": "core",
+        "weight": 0.06410494516897615
+      },
+      {
+        "word": "ssd",
+        "weight": 0.05272114972274162
+      },
+      {
+        "word": "windows",
+        "weight": 0.05058669432980037
+      },
+      {
+        "word": "fhd",
+        "weight": 0.04204885316418845
+      },
+      {
+        "word": "home",
+        "weight": 0.03706084075144059
+      },
+      {
+        "word": "black",
+        "weight": 0.033891379559422154
+      },
+      {
+        "word": "asus",
+        "weight": 0.028530564393702853
+      },
+      {
+        "word": "lenovo",
+        "weight": 0.02545700011585537
+      },
+      {
+        "word": "dell",
+        "weight": 0.024973185722729482
+      }
+    ]
+  },
+  {
+    "topic_id": 9,
+    "words": [
+      {
+        "word": "ball",
+        "weight": 0.031303966689032396
+      },
+      {
+        "word": "design",
+        "weight": 0.023842593065549356
+      },
+      {
+        "word": "cricket",
+        "weight": 0.019197500872682523
+      },
+      {
+        "word": "use",
+        "weight": 0.016734844563364187
+      },
+      {
+        "word": "versatile",
+        "weight": 0.014193521062855192
+      },
+      {
+        "word": "tennis",
+        "weight": 0.014008978297980352
+      },
+      {
+        "word": "sport",
+        "weight": 0.01400896421091342
+      },
+      {
+        "word": "woman",
+        "weight": 0.013358396413219682
+      },
+      {
+        "word": "make",
+        "weight": 0.012067115596498923
+      },
+      {
+        "word": "feature",
+        "weight": 0.01145117238846668
+      }
+    ]
+  }
+]

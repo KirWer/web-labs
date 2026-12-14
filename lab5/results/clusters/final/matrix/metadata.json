@@ -1,0 +1,44 @@
+{
+  "status": "preliminary",
+  "manual_relevance_verified": false,
+  "mode": "site_snapshot",
+  "input_sha256": "b73d51843fddcd272d9b3e9be48b910b1ed45638e16e469b726246c8735aec3d",
+  "city_site_pairs": 99,
+  "shape": [
+    15,
+    99
+  ],
+  "site_counts": {
+    "perm": 7,
+    "kungur": 2,
+    "solikamsk": 2,
+    "kudymkar": 3,
+    "berezniki": 1,
+    "kazan": 9,
+    "ufa": 7,
+    "yekaterinburg": 8,
+    "moscow": 11,
+    "nizhny_novgorod": 12,
+    "saint_petersburg": 9,
+    "petrozavodsk": 8,
+    "novosibirsk": 7,
+    "vladivostok": 9,
+    "khabarovsk": 4
+  },
+  "excluded_cities": [],
+  "below_target": [
+    "perm",
+    "kungur",
+    "solikamsk",
+    "kudymkar",
+    "berezniki",
+    "kazan",
+    "ufa",
+    "yekaterinburg",
+    "saint_petersburg",
+    "petrozavodsk",
+    "novosibirsk",
+    "vladivostok",
+    "khabarovsk"
+  ]
+}

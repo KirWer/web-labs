@@ -1,0 +1,13 @@
+{
+  "status": "preliminary",
+  "manual_relevance_verified": false,
+  "input_sha256": "06bf41ccf4684691432b125b6a8711f7666b18e6849a7707dbc15f3d38f2808c",
+  "shape": [
+    15,
+    99
+  ],
+  "random_state": 42,
+  "silhouette_metric": "euclidean",
+  "spectral_affinity": "cosine",
+  "experiments": 21
+}

@@ -1,0 +1,243 @@
+[
+  {
+    "method": "kmeans",
+    "cluster": 0,
+    "cities": [
+      "perm",
+      "kudymkar",
+      "yekaterinburg"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пельмени",
+        "mean_frequency": 0.5257936507936508
+      },
+      {
+        "dish": "пирожки",
+        "mean_frequency": 0.49007936507936506
+      },
+      {
+        "dish": "посикунчики",
+        "mean_frequency": 0.29563492063492064
+      },
+      {
+        "dish": "шаньги",
+        "mean_frequency": 0.24206349206349206
+      },
+      {
+        "dish": "бургер",
+        "mean_frequency": 0.20039682539682538
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "cluster": 1,
+    "cities": [
+      "kungur",
+      "solikamsk",
+      "berezniki",
+      "kazan",
+      "ufa",
+      "moscow",
+      "nizhny_novgorod",
+      "saint_petersburg",
+      "petrozavodsk",
+      "novosibirsk",
+      "vladivostok",
+      "khabarovsk"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пицца",
+        "mean_frequency": 0.3020232082732082
+      },
+      {
+        "dish": "суши",
+        "mean_frequency": 0.2736141173641174
+      },
+      {
+        "dish": "паста",
+        "mean_frequency": 0.24550565175565175
+      },
+      {
+        "dish": "стейк",
+        "mean_frequency": 0.2250030062530062
+      },
+      {
+        "dish": "роллы",
+        "mean_frequency": 0.22120009620009617
+      }
+    ]
+  },
+  {
+    "method": "ward",
+    "cluster": 0,
+    "cities": [
+      "kungur",
+      "solikamsk",
+      "berezniki",
+      "kazan",
+      "ufa",
+      "moscow",
+      "nizhny_novgorod",
+      "saint_petersburg",
+      "petrozavodsk",
+      "novosibirsk",
+      "vladivostok",
+      "khabarovsk"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пицца",
+        "mean_frequency": 0.3020232082732082
+      },
+      {
+        "dish": "суши",
+        "mean_frequency": 0.2736141173641174
+      },
+      {
+        "dish": "паста",
+        "mean_frequency": 0.24550565175565175
+      },
+      {
+        "dish": "стейк",
+        "mean_frequency": 0.2250030062530062
+      },
+      {
+        "dish": "роллы",
+        "mean_frequency": 0.22120009620009617
+      }
+    ]
+  },
+  {
+    "method": "ward",
+    "cluster": 1,
+    "cities": [
+      "perm",
+      "kudymkar",
+      "yekaterinburg"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пельмени",
+        "mean_frequency": 0.5257936507936508
+      },
+      {
+        "dish": "пирожки",
+        "mean_frequency": 0.49007936507936506
+      },
+      {
+        "dish": "посикунчики",
+        "mean_frequency": 0.29563492063492064
+      },
+      {
+        "dish": "шаньги",
+        "mean_frequency": 0.24206349206349206
+      },
+      {
+        "dish": "бургер",
+        "mean_frequency": 0.20039682539682538
+      }
+    ]
+  },
+  {
+    "method": "spectral",
+    "cluster": 0,
+    "cities": [
+      "berezniki",
+      "khabarovsk"
+    ],
+    "top_dishes": [
+      {
+        "dish": "стейк",
+        "mean_frequency": 0.625
+      },
+      {
+        "dish": "том-ям",
+        "mean_frequency": 0.625
+      },
+      {
+        "dish": "паста",
+        "mean_frequency": 0.5
+      },
+      {
+        "dish": "суши",
+        "mean_frequency": 0.5
+      },
+      {
+        "dish": "шаурма",
+        "mean_frequency": 0.5
+      }
+    ]
+  },
+  {
+    "method": "spectral",
+    "cluster": 1,
+    "cities": [
+      "kungur",
+      "solikamsk",
+      "kazan",
+      "ufa",
+      "moscow",
+      "nizhny_novgorod",
+      "saint_petersburg",
+      "petrozavodsk",
+      "novosibirsk",
+      "vladivostok"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пицца",
+        "mean_frequency": 0.3624278499278499
+      },
+      {
+        "dish": "роллы",
+        "mean_frequency": 0.2654401154401154
+      },
+      {
+        "dish": "суши",
+        "mean_frequency": 0.22833694083694084
+      },
+      {
+        "dish": "пельмени",
+        "mean_frequency": 0.22254689754689755
+      },
+      {
+        "dish": "котлета",
+        "mean_frequency": 0.2126623376623377
+      }
+    ]
+  },
+  {
+    "method": "spectral",
+    "cluster": 2,
+    "cities": [
+      "perm",
+      "kudymkar",
+      "yekaterinburg"
+    ],
+    "top_dishes": [
+      {
+        "dish": "пельмени",
+        "mean_frequency": 0.5257936507936508
+      },
+      {
+        "dish": "пирожки",
+        "mean_frequency": 0.49007936507936506
+      },
+      {
+        "dish": "посикунчики",
+        "mean_frequency": 0.29563492063492064
+      },
+      {
+        "dish": "шаньги",
+        "mean_frequency": 0.24206349206349206
+      },
+      {
+        "dish": "бургер",
+        "mean_frequency": 0.20039682539682538
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": "preliminary",
+  "matrix_sha256": "06bf41ccf4684691432b125b6a8711f7666b18e6849a7707dbc15f3d38f2808c",
+  "pca_explained_variance": [
+    0.1848642587194673,
+    0.14028317500412693
+  ],
+  "files": {
+    "pca_kmeans.png": "10687d84a07d2b40d21119ee3dba1aaffac68b56721730bdfc5f225b3bf7ef52",
+    "pca_ward.png": "369c56624afac73d068d727c0869ec561ec32695a60032e820b65e0cf6762cb4",
+    "pca_spectral.png": "5af49111e819085f086f6751962e6dc5e9e2bbbfcc207591c1f9eb54395b93e6",
+    "ward_dendrogram.png": "de73e08c4af37623f1def0a171d977a1d2d7b212f2dc8e1908a6656a01c5aad0",
+    "silhouette_curves.png": "ebb0ab89715980b44b6630d1990b8366e98c5245175bdd7b972435bd2b70282c",
+    "kmeans_elbow.png": "866f32622d061c8f715aa4723f24b769ac887c4ab09119c777aacf1ac541c886",
+    "dish_frequency_heatmap.png": "a02bac95f245ac3833aa661c87b1dc3986a0164d2e77a13dd60432dad5c4bc66"
+  }
+}
