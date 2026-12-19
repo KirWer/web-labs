@@ -37,7 +37,7 @@ gold/manual.txt — визуальная транскрипция страниц
 - [summary.json](results/summary.json) — маршруты, выбор модели, контрольные числа. [pages.json](results/pages.json) — варианты извлечения и объединения.
 - [metrics.csv](results/metrics.csv), [метрики по страницам](results/metrics.json), [дополнительная проверка](results/stress.json).
 - [quarantine.json](results/quarantine.json) — исходные значения и причина отказа. № 22 содержит неверный итог, № 25 — NA, № 28 — лишнюю колонку.
-- [Отчёт](docs/Lyakhin_LR9.pdf) и [пять примеров](docs/examples.md).
+- [Отчёт](docs/Ляхин_ЛР9.pdf) и [пять примеров](docs/examples.md).
 
 ## Проверка воспроизводимости в Docker
 
@@ -60,4 +60,4 @@ Write-Host "SHA-256 совпадают"
 | order_15.pdf | 0,024390 | 0,971264 | 0 | 1 |
 | order_30.pdf | 0,056338 | 0,910000 | 0 | 1 |
 
-Два случая взяты из [stress.json](results/stress.json) и не входят в десять эталонных страниц. [Версия отчёта для редактирования](docs/Lyakhin_LR9.docx).
+Два случая взяты из [stress.json](results/stress.json) и не входят в десять эталонных страниц. [Версия отчёта для редактирования](docs/Ляхин_ЛР9.docx).
