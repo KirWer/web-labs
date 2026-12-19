@@ -1,0 +1,15 @@
+.git
+.idea
+.venv
+venv
+__pycache__
+.pytest_cache
+*.pyc
+.env
+logs
+data
+results
+docs
+*.mp4
+*.pt
+*.pth

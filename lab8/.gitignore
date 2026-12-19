@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyCharm
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Pipeline data
+data/raw/*
+data/staging/*
+data/mart/*
+data/quarantine/*
+
+# Models and videos
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.mkv
+
+# System
+.DS_Store
+Thumbs.db
