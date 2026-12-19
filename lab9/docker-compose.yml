@@ -1,0 +1,8 @@
+services:
+  extract:
+    build: .
+    volumes:
+      - ./results:/app/results
+      - ./pdf:/app/pdf:ro
+      - ./gold:/app/gold:ro
+    network_mode: none

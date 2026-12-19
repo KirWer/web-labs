@@ -1,0 +1,26 @@
+[
+  {
+    "page": "15",
+    "model": "Tesseract",
+    "cer": 0.02439,
+    "teds": 0.971264
+  },
+  {
+    "page": "15",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "page": "30",
+    "model": "Tesseract",
+    "cer": 0.056338,
+    "teds": 0.91
+  },
+  {
+    "page": "30",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  }
+]

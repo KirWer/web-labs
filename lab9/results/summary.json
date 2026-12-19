@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "Tesseract": {
+      "cer": 0.0,
+      "teds": 1.0,
+      "passed": 25
+    },
+    "RapidOCR": {
+      "cer": 0.0,
+      "teds": 1.0,
+      "passed": 27
+    }
+  },
+  "selected": "RapidOCR",
+  "types": {
+    "digital": 10,
+    "scan": 10,
+    "hybrid": 10
+  },
+  "routes": {
+    "parser": 10,
+    "OCR": 20
+  },
+  "accepted": 27,
+  "rows": 96,
+  "quarantine": 3
+}

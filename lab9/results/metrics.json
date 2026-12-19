@@ -1,0 +1,122 @@
+[
+  {
+    "source": "order_01.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_01.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_02.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_02.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_03.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_03.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_04.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_04.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_05.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_05.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_06.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_06.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_07.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_07.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_08.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_08.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_09.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_09.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_10.pdf",
+    "model": "Tesseract",
+    "cer": 0.0,
+    "teds": 1.0
+  },
+  {
+    "source": "order_10.pdf",
+    "model": "RapidOCR",
+    "cer": 0.0,
+    "teds": 1.0
+  }
+]

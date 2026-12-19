@@ -1,0 +1,107 @@
+[
+  {
+    "source": "order_22.pdf",
+    "page": 1,
+    "kind": "digital",
+    "method": "parser",
+    "confidence": 1.0,
+    "reason": "incorrect total",
+    "rows": [
+      [
+        "Code",
+        "Units",
+        "Amount"
+      ],
+      [
+        "4846",
+        "2",
+        "112"
+      ],
+      [
+        "4461",
+        "2",
+        "136"
+      ],
+      [
+        "1111",
+        "7",
+        "595"
+      ],
+      [
+        "3576",
+        "6",
+        "228"
+      ],
+      [
+        "Total",
+        "1072"
+      ]
+    ]
+  },
+  {
+    "source": "order_25.pdf",
+    "page": 1,
+    "kind": "digital",
+    "method": "parser",
+    "confidence": 1.0,
+    "reason": "non-numeric field",
+    "rows": [
+      [
+        "Code",
+        "Units",
+        "Amount"
+      ],
+      [
+        "9084",
+        "2",
+        "NA"
+      ],
+      [
+        "3843",
+        "9",
+        "189"
+      ],
+      [
+        "4607",
+        "5",
+        "380"
+      ],
+      [
+        "Total",
+        "639"
+      ]
+    ]
+  },
+  {
+    "source": "order_28.pdf",
+    "page": 1,
+    "kind": "digital",
+    "method": "parser",
+    "confidence": 1.0,
+    "reason": "columns / colspan",
+    "rows": [
+      [
+        "Code",
+        "Units",
+        "Tax",
+        "Amount"
+      ],
+      [
+        "3472",
+        "4",
+        "0",
+        "220"
+      ],
+      [
+        "1587",
+        "5",
+        "0",
+        "315"
+      ],
+      [
+        "Total",
+        "535"
+      ]
+    ]
+  }
+]
